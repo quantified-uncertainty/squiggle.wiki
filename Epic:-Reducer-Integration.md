@@ -14,7 +14,7 @@ From Quinn, at: https://github.com/QURIresearch/squiggle/pull/68#issuecomment-10
 - [ ] variable definition
 - [ ] variable scope block
 - [ ] single-line comments "#"
-- [ ] CodeTreeValue should have a ``Distribution`` type
+- [ ] CodeTreeValue should have a ``distribution`` type
 - [ ] logging
 - [ ] if then else
 - [ ] accept outside environments (see [PR #53](https://github.com/QURIresearch/squiggle/pull/53))
@@ -22,5 +22,5 @@ From Quinn, at: https://github.com/QURIresearch/squiggle/pull/68#issuecomment-10
 - [ ] store information on code trails, for debugging
 
 ## Future Reducer Improvements
-- Better documentation
-- Better compartmentalization of functionality. Remove dependencies of ``CodeTree`` on ``Extension`` and ``MathJs``
+- [ ] Better documentation
+- [ ] Better compartmentalization of functionality. Remove dependencies of ``CodeTree`` on ``Extension`` and ``MathJs``

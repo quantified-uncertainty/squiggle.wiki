@@ -21,6 +21,6 @@ From Quinn, at: https://github.com/QURIresearch/squiggle/pull/68#issuecomment-10
 - [ ] simple support for look-ahead, for mathematical optimizations
 - [ ] store information on code trails, for debugging
 
-## Future Reducer Improvements
+## Future Reducer Cleanup
 - [ ] Better documentation
 - [ ] Better compartmentalization of functionality. Remove dependencies of ``CodeTree`` on ``Extension`` and ``MathJs``

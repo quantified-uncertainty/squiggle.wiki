@@ -23,5 +23,5 @@ From Quinn, at: https://github.com/QURIresearch/squiggle/pull/68#issuecomment-10
 
 ## Future Reducer Cleanup
 - [ ] Better documentation
-- [ ] Better compartmentalization of functionality. Remove dependencies of ``CodeTree`` on ``Extension`` and ``MathJs``
+- [ ] See if we might be able to get compartmentalization of functionality around ``CodeTree``, ``Extension`` and ``MathJs``
 - [ ] Use at least 1-3 Rescript Interface files (assuming this is found to still make sense)

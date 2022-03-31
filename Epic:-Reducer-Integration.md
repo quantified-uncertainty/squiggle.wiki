@@ -17,4 +17,3 @@ Doing a solid job both integrating it into our current codebase, and then making
 ## Future Reducer Cleanup
 - [ ] Better documentation
 - [ ] See if we might be able to get compartmentalization of functionality around ``CodeTree``, ``Extension`` and ``MathJs``
-- [ ] Use at least 1-3 Rescript Interface files (assuming this is found to still make sense)

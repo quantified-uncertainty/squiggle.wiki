@@ -18,4 +18,4 @@ Particularly useful plugins that we use:
 
 # Frontend
 
-We use [Relay](https://relay.dev/).
+We use [[Relay]].

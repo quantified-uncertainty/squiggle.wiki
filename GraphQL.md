@@ -16,6 +16,8 @@ Particularly useful plugins that we use:
 - [Prisma plugin](https://pothos-graphql.dev/docs/plugins/prisma)
 - [Relay plugin](https://pothos-graphql.dev/docs/plugins/relay)
 
+We use about [half of all official Pothos plugins](https://pothos-graphql.dev/docs/plugins) and they all seem well-designed, so feel free to use whatever you need.
+
 # Frontend
 
 We use [[Relay]].

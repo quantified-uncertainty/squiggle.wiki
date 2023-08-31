@@ -18,6 +18,8 @@ There's a common pattern that we use, based on [issue-tracker-next-v13](https://
 - `<SomeNamePage>` component, defined in `./SomeNamePage.tsx`, loads the query result through `useSerializablePreloadedQuery` and `usePreloadedQuery` hooks
 - `SomeNamePage.tsx` is a client component (should have `"use client"` pragma)
 
+Other components that are included by `SomeNamePage.tsx` and are rendered on the first load shouldn't do their own GraphQL queries, but should export GraphQL fragments instead, as recommended by the [Relay documentation](https://relay.dev/docs/tutorial/fragments-1/).
+
 PR for this pattern: [#2131](https://github.com/quantified-uncertainty/squiggle/pull/2131).
 
 Example: [page.tsx](https://github.com/quantified-uncertainty/squiggle/blob/main/packages/hub/src/app/page.tsx), [FrontPage.tsx](https://github.com/quantified-uncertainty/squiggle/blob/main/packages/hub/src/app/FrontPage.tsx).

@@ -13,9 +13,9 @@ If you use VS Code, you can install [Relay GraphQL extension](https://marketplac
 There's a common pattern that we use, based on [issue-tracker-next-v13](https://github.com/relayjs/relay-examples/tree/main/issue-tracker-next-v13) official example:
 
 - `page.tsx` is an RSC (shouldn't have `"use client"` pragma)
-- `page.tsx` loads the initial query with `loadSerializableQuery`
+- `page.tsx` loads the initial query with `loadPageQuery`
 - `page.tsx` renders the `<SomeNamePage>` component with `query={query}` prop
-- `<SomeNamePage>` component, defined in `./SomeNamePage.tsx`, loads the query result through `useSerializablePreloadedQuery` and `usePreloadedQuery` hooks
+- `<SomeNamePage>` component, defined in `./SomeNamePage.tsx`, loads the query result through `usePageQuery` hook
 - `SomeNamePage.tsx` is a client component (should have `"use client"` pragma)
 
 Other components that are included by `SomeNamePage.tsx` and are rendered on the first load shouldn't do their own GraphQL queries, but should export GraphQL fragments instead, as recommended by the [Relay documentation](https://relay.dev/docs/tutorial/fragments-1/).

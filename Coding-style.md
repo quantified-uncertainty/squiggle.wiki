@@ -1,0 +1,1 @@
+Explained in https://github.com/quantified-uncertainty/squiggle/blob/main/CONTRIBUTING.md.

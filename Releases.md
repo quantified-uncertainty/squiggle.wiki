@@ -15,6 +15,7 @@ For now, this action should be invoked manually: go to https://github.com/quanti
 Recommended flow:
 1. Run `Release` action when you want to do a new release
 2. Review the PR, especially the generated website changelog and updated versions
-3. If everything is ok, merge the PR
-4. Run `Release` action again; check the logs to make sure that all packages were published and GitHub releases were updated
-5. Announce on EA Forecasting Slack, Squiggle Discord and QURI Medley newsletter
+3. If any changelog files are messy, update files in `.changeset` until things are satisfactory; push to `main` directly and re-run the action to update the PR
+4. If everything is ok, merge the PR
+5. Run `Release` action again; check the logs to make sure that all packages were published and GitHub releases were updated
+6. Announce on EA Forecasting Slack, Squiggle Discord and QURI Medley newsletter

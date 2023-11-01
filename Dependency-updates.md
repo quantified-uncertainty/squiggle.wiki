@@ -9,6 +9,7 @@ Rules of thumb for deciding whether merging a dependabot PR is safe:
   - examples: `codemirror` and `eslint` are quite stable and backward-compatbible; `next` sometimes break things in minor releases
 - read through release notes (or go to the original repo if dependabot failed to extract the notes) to see if there's anything important
 - failing tests: investigate
+- estimate the risks: if the update is for something minor that will be detected during CI and deployment, then it might be fine to merge and then fix later even if tests haven't passed yet
 - if it looks like a PR could affect visual styles or component behavior, go to Vercel deployment and redeploy (Vercel deployments for dependabot PRs are disabled by default), then check manually
 
 **Merge order tip**: try to bulk-merge multiple easy PRs first (things such as `@types/*`), then dependabot will rebase the remaining PRs on top of new `main` faster.

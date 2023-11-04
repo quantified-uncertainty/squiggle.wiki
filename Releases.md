@@ -36,7 +36,10 @@ For now, Release action should be invoked manually: go to https://github.com/qua
 1. Run `Release` action when you want to do a new release
 2. Review the PR, especially the generated website changelog and updated versions
 3. If any changelog files are messy, update files in `.changeset` until things are satisfactory; push to `main` directly and re-run the action to update the PR
-4. If everything is ok, merge the PR
-5. Run `Release` action again; check the logs to make sure that all packages were published and GitHub releases were updated
+  - alternatively, you can just update the generated `CHANGELOG.md` files in the PR and push to it
+4. If everything is ok, merge the PR.
+5. Run `Release` action again; check the logs to make sure that all packages were published and GitHub releases were updated.
+  - if publishing has failed, finish it manually, and then re-run the action with `"Run post-publish script without publishing"` checkbox  checked
 6. Check the newly opened post-release PR, review it and merge it too.
-6. Announce on EA Forecasting Slack, Squiggle Discord and QURI Medley newsletter
+7. Update Squiggle versions on Squiggle Hub in the database.
+8. Announce on EA Forecasting Slack, Squiggle Discord and QURI Medley newsletter

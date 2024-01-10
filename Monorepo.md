@@ -22,8 +22,13 @@ Take a look at our root-level [turbo.json](https://github.com/quantified-uncerta
 
 You can often use `turbo run` instead of `pnpm run` to run tasks while making sure that dependencies are built. For example, call `npx turbo test` instead of `pnpm test` in a package's directory. (Using `pnpm test` is ok too, if you know that dependencies are ready, but `turbo test` might be more convenient if you've just pulled new commits or switched to a new branch).
 
-# Typescript
+# TypeScript
 
+## Configs
+
+Common TypeScript configs are in [packages/configs](https://github.com/quantified-uncertainty/squiggle/tree/main/packages/configs). You should [extend](https://www.typescriptlang.org/tsconfig#extends) `tsconfig.base.json` for most packages and `tsconfig.nextjs.json` for Next.js apps (documentation website and Squiggle Hub).
+
+## Project references
 We use [project references](https://www.typescriptlang.org/docs/handbook/project-references.html) to make Typescript aware of our package dependency graph.
 
 This might have been a mistake: sometimes (rarely) there's a collision between Typescript trying to build dependencies and `turbo` running builds in parallel. This might lead to failing CI jobs with error messages about bad file timestamps.

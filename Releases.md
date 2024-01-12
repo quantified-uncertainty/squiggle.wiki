@@ -52,7 +52,8 @@ Cleanup _before_ the fixed release:
 - remove the broken version from `versioned-components/` dependencies and code
 
 Cleanup _after_ the fixed release:
-- unpublish the packages for the broken release from NPM (`pnpm unpublish @quri/squiggle-lang@0.9.1`, repeat for all packages in `fixed` list from `.changeset/config.json`)
+- deprecate the packages for the broken release from NPM (`pnpm deprecate @quri/squiggle-lang@0.9.1`, repeat for all packages in `fixed` list from `.changeset/config.json`)
+  - you can `pnpm unpublish` `@quri/squiggle-components`, but for all other packages NPM won't allow unpublish because of dependents check; see [npm docs](https://docs.npmjs.com/policies/unpublish) for more
 - merge [Github Releases notes](https://github.com/quantified-uncertainty/squiggle/releases) manually
 - Note: it's not possible to unpublish [a specific VS Code extension](https://github.com/microsoft/vsmarketplace/issues/235)
 - merge changes in `CHANGELOG.md` files and and `vX.Y.Z.mdx` file in website documentation

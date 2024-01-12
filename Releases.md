@@ -43,3 +43,15 @@ For now, Release action should be invoked manually: go to https://github.com/qua
 6. Check the newly opened post-release PR, review it and merge it too.
 7. Update Squiggle versions on Squiggle Hub in the database.
 8. Announce on EA Forecasting Slack, Squiggle Discord and QURI Medley newsletter
+
+## Recovering from broken published releases
+
+If you've accidentally published a version that doesn't work, you'll have to publish a new patch version (e.g. if `0.9.1` is broken, publish `0.9.2`).
+
+Cleanup _before_ the fixed release:
+- remove the broken version from `versioned-components/` dependencies and code
+
+Cleanup _after_ the fixed release:
+- unpublish the packages for the broken release from NPM (`pnpm unpublish @quri/squiggle-lang@0.9.1`, repeat for all packages in `fixed` list from `.changeset/config.json`)
+- merge [Github Releases notes](https://github.com/quantified-uncertainty/squiggle/releases) manually
+- Note: it's not possible to unpublish [a specific VS Code extension](https://github.com/microsoft/vsmarketplace/issues/235)

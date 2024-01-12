@@ -48,12 +48,17 @@ For now, Release action should be invoked manually: go to https://github.com/qua
 
 If you've accidentally published a version that doesn't work, you'll have to publish a new patch version (e.g. if `0.9.1` is broken, publish `0.9.2`).
 
-Cleanup _before_ the fixed release:
+You'll probably need to run `changeset-version` script locally and do a few patches by hand; our GitHub Action flow doesn't automate the recovery process.
+
+Cleanup _before_ publishing the fixed release:
 - remove the broken version from `versioned-components/` dependencies and code
+- merge changes in `CHANGELOG.md` files and and `vX.Y.Z.mdx` file in website documentation:
+  - replace the version in `*.md`
+  - rename the mdx file in website changelogs
+  - also don't forget to rename the reference to `vX.Y.Z.mdx` file in `_meta.json`
 
 Cleanup _after_ the fixed release:
 - deprecate the packages for the broken release from NPM (`pnpm deprecate @quri/squiggle-lang@0.9.1`, repeat for all packages in `fixed` list from `.changeset/config.json`)
   - you can `pnpm unpublish` `@quri/squiggle-components` instead of deprecating, but for all other packages NPM won't allow unpublish because of dependents check; see [npm docs](https://docs.npmjs.com/policies/unpublish) for more
 - merge [Github Releases notes](https://github.com/quantified-uncertainty/squiggle/releases) manually
 - Note: it's not possible to unpublish [a specific VS Code extension](https://github.com/microsoft/vsmarketplace/issues/235)
-- merge changes in `CHANGELOG.md` files and and `vX.Y.Z.mdx` file in website documentation

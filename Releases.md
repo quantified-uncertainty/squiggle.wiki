@@ -1,11 +1,11 @@
 Releases are automated with a custom GitHub Action: [Release](https://github.com/quantified-uncertainty/squiggle/actions/workflows/release.yml).
 
-## Release Action
+## Release PR
 
-It's based on [@changesets/action](https://github.com/changesets/action) and does one of the following:
-1. Open a PR when there are new changesets on `main`
-2. Update a PR if one already exists
-3. When that PR is merged, and so there are no new changesets:
+When you run the [Release action](https://github.com/quantified-uncertainty/squiggle/actions/workflows/release.yml), it will do one of the following:
+1. **If there are new changesets on `main`**: open a "New Release" PR
+2. **If there are new changesets on `main`, and the "New Release" PR already exists**: Update the PR
+3. **If there are no new changesets on `main`** (i.e. immediately after the "New Release" PR is merged):
   - NPM packages will be published to NPM
   - `vscode-squiggle` extension will be published to VS Code marketplace
   - also, [Changelog](https://www.squiggle-language.com/docs/Changelog) on the website will be updated
